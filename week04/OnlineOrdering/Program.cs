@@ -9,10 +9,10 @@ class Program
 
         // CREATE CUSTOMER ADDRESS
         Address address1 = new Address(
-            "15 Lagos Street",
+            "No. 117 Awolowo way",
             "Ikeja",
             "Lagos State",
-            "Nigeria"
+            "Nigeria."
         );
 
         // CREATE CUSTOMER

@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.5.002.0
+VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week01", "week01", "{7D98D489-4D78-4660-B2EC-D9514D3AF13D}"
 EndProject
@@ -45,7 +45,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week03", "week03", "{F02862
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ScriptureMemorizer", "week03\ScriptureMemorizer\ScriptureMemorizer.csproj", "{B3A2033E-30AB-4EC0-AA9F-6ACC7AA1A2D5}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fractions", "week03\Fractions\Fractions.csproj", "{6D76A1CF-EC33-4A11-A4D1-875E3BC9B0F4}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Fractions", "week03\Fractions\Fractions.cs", "{6D76A1CF-EC33-4A11-A4D1-875E3BC9B0F4}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week04", "week04", "{DF91008F-F53E-47FA-8705-F7975A484AC4}"
 EndProject

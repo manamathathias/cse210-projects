@@ -35,17 +35,17 @@ class Program
         );
 
         video2.AddComment(new Comment(
-            "Peter",
+            "Daniel",
             "Great explanation."
         ));
 
         video2.AddComment(new Comment(
-            "Sarah",
+            "Peace",
             "I learned something new."
         ));
 
         video2.AddComment(new Comment(
-            "James",
+            "Jude",
             "Very informative video."
         ));
 
@@ -57,17 +57,17 @@ class Program
         );
 
         video3.AddComment(new Comment(
-            "Michael",
+            "Mark",
             "HTML is interesting."
         ));
 
         video3.AddComment(new Comment(
-            "Grace",
+            "Gift",
             "Thank you for sharing."
         ));
 
         video3.AddComment(new Comment(
-            "Daniel",
+            "Judas",
             "I look forward to more tutorials."
         ));
 

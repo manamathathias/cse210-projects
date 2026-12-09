@@ -1,15 +1,13 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-
-// CREATIVITY AND EXCEEDED REQUIREMENTS:
 // 1. Levels: every 1000 points raises your level. Each level has a title
 //    (Seeker, Disciple, Pilgrim, Faithful, Ninja Unicorn).
 // 2. Level-up alerts: the program announces when you reach a new level.
 // 3. Checklist bonuses: checklist goals award a bonus on the final completion.
 // 4. Save/load keeps the score, every goal, and checklist progress.
 // 5. Negative goals: bad habits subtract points. The score never drops below zero.
-
+// 6. Eternal goals: these are never complete, but they can be recorded for points. Polymorphism: goal declears abstract RecordEvent, Iscomplete,GetDetailsString, and GetsStringRepresentation. Each derived Class Overrides them, and stores every goal in one List<Goal>.
 public class Program
 {
     private static int _score = 0;
